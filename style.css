@@ -1,0 +1,105 @@
+.cri{
+    background-image: url(woman.jpg);
+    height: 635px;
+    width: 700px;
+    margin-left: -10px;
+    margin-top: -10px;
+}
+.ron{
+    background-color: rgba(0, 0, 255, 0);
+    height: 642px;
+    width: 668px;
+    margin-left: 690px;
+    margin-top: -650px;
+}
+.lat{
+    height: 70px;
+    width: 350px;
+    margin-left: 130px;
+    margin-top: 80px;
+}
+.am{
+    position: absolute;
+    margin-left: -320px;
+    margin-top: 180px;
+    color: rgb(88, 87, 87);
+    font-size: small;
+}
+#ame{
+    position: absolute;
+    height: 30px;
+    width: 347px;
+    margin-left: -352px;
+    margin-top: 200px;
+    background-color: rgb(217, 255, 255);
+    border: none;
+}
+.as{
+    color: rgb(104, 103, 103);
+}
+.ord{
+    
+    position: absolute;
+    margin-left: -320px;
+    margin-top: 250px;
+    color: rgb(100, 98, 98);
+    font-size: small;
+}
+#pas{
+    position: absolute;
+    height: 30px;
+    width: 347px;
+    margin-left: -352px;
+    margin-top: 270px;
+    background-color: rgb(217, 255, 255);
+    border: none;
+}
+.pa{
+    color: gray;
+}
+.word{
+    margin-left: 130px;
+    margin-top: 175px;
+    color: brown;
+}
+.sword{
+    height: 30px;
+    width: 347px;
+    margin-left: 129px;
+    background-color: brown;
+    color: white;
+    border: none;
+    font-size: x-small;
+}
+.nity{
+    position: absolute;
+    margin-left: -350px;
+    margin-top: 40px;
+    font-size: smaller;
+    text-decoration: none;
+    color: brown;
+}
+.tee{
+       text-align: justify;
+       width: 480px;
+       height: 20px;
+}
+.tea{
+    margin-left: 127px;
+    margin-top: 50px;
+}
+.nan{
+    color: rgb(209, 26, 26);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.man{
+    color: rgb(51, 51, 51);
+}
+.wo{
+    color: rgb(51, 51, 51);
+}
+.bag{
+    margin-left: 220px;
+    margin-top: 80px;
+    color: rgb(61, 60, 60);
+}
